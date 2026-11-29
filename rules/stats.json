@@ -9,31 +9,31 @@
     "script": 169,
     "stylesheet": 2,
     "subdocument": 13,
-    "third-party": 4021,
+    "third-party": 4022,
     "websocket": 3,
     "xmlhttprequest": 84
   },
   "generated": {
-    "block_total": 48382,
+    "block_total": 48385,
     "domain": 40731,
     "unconditional_exceptions": 44,
-    "url_regex": 7651
+    "url_regex": 7654
   },
   "skipped": {
     "cosmetic": 2,
     "metadata_or_comment": 683,
     "non_blocking_modifier": 3,
-    "scoped_exception": 813,
-    "unsupported_block_options": 4725
+    "scoped_exception": 815,
+    "unsupported_block_options": 4726
   },
   "source": "https://easylist-downloads.adblockplus.org/easyprivacy.txt",
-  "source_lines": 54657,
+  "source_lines": 54663,
   "upstream": {
-    "Checksum": "CAYRPX3eVpr4dX6tczZlOQ",
+    "Checksum": "dat068oWPyw7HgwX97l4cA",
     "Homepage": "https://easylist.to/",
-    "Last modified": "28 Nov 2026 11:52 UTC",
+    "Last modified": "29 Nov 2026 12:03 UTC",
     "Licence": "https://easylist.to/pages/licence.html",
     "Title": "EasyPrivacy",
-    "Version": "202611281152"
+    "Version": "202611291203"
   }
 }
