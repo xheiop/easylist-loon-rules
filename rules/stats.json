@@ -2,7 +2,7 @@
   "discarded_abp_options": {
     "document": 1,
     "domain": 190,
-    "image": 356,
+    "image": 357,
     "media": 1,
     "other": 3,
     "ping": 69,
@@ -14,8 +14,8 @@
     "xmlhttprequest": 84
   },
   "generated": {
-    "block_total": 48428,
-    "domain": 40735,
+    "block_total": 48430,
+    "domain": 40737,
     "unconditional_exceptions": 44,
     "url_regex": 7693
   },
@@ -24,16 +24,16 @@
     "metadata_or_comment": 683,
     "non_blocking_modifier": 3,
     "scoped_exception": 816,
-    "unsupported_block_options": 4729
+    "unsupported_block_options": 4730
   },
   "source": "https://easylist-downloads.adblockplus.org/easyprivacy.txt",
-  "source_lines": 54711,
+  "source_lines": 54714,
   "upstream": {
-    "Checksum": "6ni9t+9B+K2L25uhbXRZJQ",
+    "Checksum": "gBnNxwq10Kkd0gP4ZQctZw",
     "Homepage": "https://easylist.to/",
-    "Last modified": "07 Dec 2026 13:42 UTC",
+    "Last modified": "08 Dec 2026 14:31 UTC",
     "Licence": "https://easylist.to/pages/licence.html",
     "Title": "EasyPrivacy",
-    "Version": "202612071342"
+    "Version": "202612081431"
   }
 }

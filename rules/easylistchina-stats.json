@@ -12,26 +12,26 @@
     "xmlhttprequest": 17
   },
   "generated": {
-    "block_total": 9921,
-    "domain": 5735,
+    "block_total": 9935,
+    "domain": 5747,
     "unconditional_exceptions": 435,
-    "url_regex": 4186
+    "url_regex": 4188
   },
   "skipped": {
-    "cosmetic": 6271,
+    "cosmetic": 6274,
     "metadata_or_comment": 105,
     "non_blocking_modifier": 21,
-    "scoped_exception": 521,
+    "scoped_exception": 522,
     "unsupported_block_options": 606
   },
   "source": "https://easylist-downloads.adblockplus.org/easylistchina.txt",
-  "source_lines": 17880,
+  "source_lines": 17898,
   "upstream": {
-    "Checksum": "D/ffTidkSmCrx8KR+KZMLA",
+    "Checksum": "c7FS1A5G5mlVtvEaQQgqWw",
     "Homepage": "https://github.com/easylist/easylistchina/",
-    "Last modified": "07 Dec 2026 13:42 UTC",
+    "Last modified": "08 Dec 2026 14:31 UTC",
     "Licence": "https://easylist.to/pages/licence.html",
     "Title": "EasyList China",
-    "Version": "202612071342"
+    "Version": "202612081431"
   }
 }
