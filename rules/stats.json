@@ -14,10 +14,10 @@
     "xmlhttprequest": 84
   },
   "generated": {
-    "block_total": 48475,
-    "domain": 40762,
+    "block_total": 48477,
+    "domain": 40763,
     "unconditional_exceptions": 44,
-    "url_regex": 7713
+    "url_regex": 7714
   },
   "skipped": {
     "cosmetic": 2,
@@ -27,13 +27,13 @@
     "unsupported_block_options": 4736
   },
   "source": "https://easylist-downloads.adblockplus.org/easyprivacy.txt",
-  "source_lines": 54769,
+  "source_lines": 54771,
   "upstream": {
-    "Checksum": "A+Fr+QiNIDD1QrrP5No8KA",
+    "Checksum": "4Al64XekWyeQ17nyASxyMg",
     "Homepage": "https://easylist.to/",
-    "Last modified": "20 Dec 2026 09:22 UTC",
+    "Last modified": "21 Dec 2026 10:42 UTC",
     "Licence": "https://easylist.to/pages/licence.html",
     "Title": "EasyPrivacy",
-    "Version": "202612200922"
+    "Version": "202612211042"
   }
 }
